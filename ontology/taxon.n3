@@ -1,0 +1,44 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/millettia-pinnata>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Millettia pinnata (L.) Panigrahi" ;
+    dwc:vernacularName "Pongamia (Karanj Oilseed Tree)" ;
+    dwc:family "Fabaceae" ;
+    dwc:order "Fabales" ;
+    dwc:taxonConceptID <https://id.biodiversity.org.au/taxon/apni/51771584> ;
+    ecopunk:gbifUsageKey "5357476"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "2218"^^xsd:integer ;
+    ecopunk:domesticationStatus "cultivated_wild_taxon" ;
+    ecopunk:fireResponse "riparian_resprouter_n_fixer" ;
+    ecopunk:maxHeightM "11.5"^^xsd:double ;
+    ecopunk:canopyWidthM "9.8"^^xsd:double ;
+    ecopunk:rootDepthM "3.2"^^xsd:double ;
+    ecopunk:leafMassPerAreaGm2 "112.0"^^xsd:double ;
+    ecopunk:leafDryMatterContentMgG "360.0"^^xsd:double ;
+    ecopunk:leafNitrogenMgG "31.5"^^xsd:double ;
+    ecopunk:seedDryMassMg "1450.0"^^xsd:double ;
+    prov:wasDerivedFrom <https://doi.org/10.1038/s41597-021-01006-6> , <https://id.biodiversity.org.au/taxon/apni/51771584> .
+
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/millettia-pinnata> .
+<https://ecopunk.org/entity/taxa/dacelo-novaeguineae> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/millettia-pinnata> .
+
+
+{
+    ?bird ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/millettia-pinnata> ;
+          ecopunk:landsOnBough ?tree .
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/millettia-pinnata> .
+} => {
+    ?tree ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/millettia-pinnata#morph_bough_perch_deflection> ;
+          ecopunk:emitsTopic <https://ecopunk.org/topic/bough_perch_impulse> .
+} .
+
+{
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/millettia-pinnata> ;
+          ecopunk:plantedOnSlopedTerrain ?cell .
+} => {
+    ?tree ecopunk:enforcesSubterraneanRootBoundaryIK <https://ecopunk.org/entity/taxa/millettia-pinnata#joint_taproot_tip> .
+} .
