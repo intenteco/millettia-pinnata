@@ -1,9 +1,9 @@
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix ecopunk: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/taxa/millettia-pinnata>
+<https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata>
     a ecopunk:TaxonEmbodiment , dwc:Taxon ;
     dwc:scientificName "Millettia pinnata (L.) Panigrahi" ;
     dwc:vernacularName "Pongamia (Karanj Oilseed Tree)" ;
@@ -23,22 +23,22 @@
     ecopunk:seedDryMassMg "1450.0"^^xsd:double ;
     prov:wasDerivedFrom <https://doi.org/10.1038/s41597-021-01006-6> , <https://id.biodiversity.org.au/taxon/apni/51771584> .
 
-<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/millettia-pinnata> .
-<https://ecopunk.org/entity/taxa/dacelo-novaeguineae> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/millettia-pinnata> .
+<https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata> .
+<https://ns.civics.au/ecopunk/entity/taxa/dacelo-novaeguineae> ecopunk:canPerchOnTaxon <https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata> .
 
 
 {
-    ?bird ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/millettia-pinnata> ;
+    ?bird ecopunk:canPerchOnTaxon <https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata> ;
           ecopunk:landsOnBough ?tree .
-    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/millettia-pinnata> .
+    ?tree ecopunk:taxon <https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata> .
 } => {
-    ?tree ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/millettia-pinnata#morph_bough_perch_deflection> ;
-          ecopunk:emitsTopic <https://ecopunk.org/topic/bough_perch_impulse> .
+    ?tree ecopunk:activatesMorph <https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata#morph_bough_perch_deflection> ;
+          ecopunk:emitsTopic <https://ns.civics.au/ecopunk/topic/bough_perch_impulse> .
 } .
 
 {
-    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/millettia-pinnata> ;
+    ?tree ecopunk:taxon <https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata> ;
           ecopunk:plantedOnSlopedTerrain ?cell .
 } => {
-    ?tree ecopunk:enforcesSubterraneanRootBoundaryIK <https://ecopunk.org/entity/taxa/millettia-pinnata#joint_taproot_tip> .
+    ?tree ecopunk:enforcesSubterraneanRootBoundaryIK <https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata#joint_taproot_tip> .
 } .

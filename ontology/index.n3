@@ -1,8 +1,8 @@
-@prefix qualia: <https://qualiadb.org/ontology/> .
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology/> .
+@prefix ecopunk: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://ecopunk.org/entity/taxa/millettia-pinnata>
+<https://ns.civics.au/ecopunk/entity/taxa/millettia-pinnata>
     a ecopunk:TaxonEmbodiment ;
     dct:title "Millettia pinnata (L.) Panigrahi (Pongamia (Karanj Oilseed Tree))" ;
     dct:creator "Timothy Charles Holborn" ;

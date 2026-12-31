@@ -1,7 +1,7 @@
 {
   "slug": "millettia-pinnata",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\millettia-pinnata",
+  "local_path": "<workspace>\eco-intent\\millettia-pinnata",
   "target_github_repo": "https://github.com/intenteco/millettia-pinnata",
   "family_id": "flora_groundcover_herb",
   "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",

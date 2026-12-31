@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 809088,
-    "path": "\\\\?\\C:\\github\\eco-intent\\millettia-pinnata\\dist\\millettia-pinnata.10d",
+    "path": "\\/?/<workspace>/eco-intent/millettia-pinnata/dist/millettia-pinnata.10d",
     "sha256": "4e0803ddb0b55fcac8aee06ec93e82d3483a0534c075a79cfe7df506156981bc"
   },
   "textures": {
