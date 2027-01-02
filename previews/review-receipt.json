@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1024064,
-    "path": "\\\\?\\C:\\github\\eco-intent\\millettia-pinnata\\dist\\millettia-pinnata-pbr.10d",
+    "path": "millettia-pinnata/dist/millettia-pinnata-pbr.10d",
     "sha256": "a6238619999ce2025191110a6a5ae3295e449f03ef9aa501b35fe066b2328d16"
   },
   "textures": {
     "asset_key": "outputs/millettia-pinnata-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\millettia-pinnata\\dist\\millettia-pinnata.hmc",
+    "hmc_path": "millettia-pinnata/dist/millettia-pinnata.hmc",
     "hmc_sha256": "381e4caf3364e993f717d784b8f23541a0fcf46d5045e7b7b252d44213de42dc",
     "requested": 0,
     "resident": 0
